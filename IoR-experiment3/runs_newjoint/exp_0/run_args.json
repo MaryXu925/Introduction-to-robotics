@@ -1,0 +1,29 @@
+{
+  "chain_path": "arm_files/new_mycobot_pro_320_pi_2022.urdf",
+  "train_data_path": "data/train_2500000.hdf5",
+  "test_data_path": "data/test_5000.hdf5",
+  "num_joints": 6,
+  "early_stopping_epochs": 30,
+  "hypernet_input_dim": 6,
+  "lr": 0.002,
+  "num_epochs": 200,
+  "num_solutions_validation": 5,
+  "batch_size": 1024,
+  "embedding_dim": 256,
+  "hypernet_hidden_size": 1024,
+  "hypernet_num_hidden_layers": 2,
+  "jointnet_hidden_size": 256,
+  "num_gaussians": 60,
+  "with_orientation": true,
+  "grad_clip": 1,
+  "exp_dir": "runs_newjoint",
+  "jointnet_layers": [
+    4,
+    4,
+    3,
+    3,
+    2,
+    2
+  ],
+  "jointnet_output_dim": 180
+}

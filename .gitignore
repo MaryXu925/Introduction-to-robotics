@@ -1,0 +1,13 @@
+*.pt
+# large files
+Experiment2/IMU相关/IM948/1.上位机软件及参考示例源码/NET Framework 4.8运行库-x86-x64-allos-enu.exe
+IoR-experiment3/data/train_2500000.hdf5
+
+# ignore all .exe
+*.exe
+
+# ignore HDF5
+*.hdf5
+
+# ignore pytorch model files
+*.pt
